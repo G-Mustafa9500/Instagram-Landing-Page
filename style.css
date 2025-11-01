@@ -1,0 +1,96 @@
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.image img{
+    margin-top: 70px;
+    margin-right: 500px;
+}
+.image{
+    display: flex;
+    width: 49%;
+}
+#img{
+    width: 180px;
+    height: 53px;
+    margin-top: -200px;
+    margin-bottom: 20px;
+    margin-left: 50px;
+}
+.hr{
+    display: flex;
+    width: 275px;
+    color: black;
+    margin-left: 17px;
+    margin-top: 10px;
+}
+hr{
+    width: 118px;
+    /* font-weight: bold !important; */
+    height: 1px;
+    color: black;
+    background-color: black;
+    /* border-radius: 30px; */
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    margin-top: 350px;
+}
+.form input{
+    padding: 11px;
+    width: 170px;
+    background: none;
+    backdrop-filter: 5px;
+    margin-left: 12px;
+    border-bottom: 2px solid rgb(0, 0, 0) !important;
+    border: none;
+    color: rgb(0, 0, 0);
+    padding-right: 100px;
+}
+.form input:focus{
+    outline: none;
+}
+.form button{
+    padding: 8px;
+    border-radius: 20px;
+    margin: 4px;
+    margin-top: 15px;
+    background-color:rgb(33, 114, 255) ;
+    font-weight: bolder;
+    transition: 0.6s;
+    margin-left: 20px;
+}
+A{
+    margin-left: 5px;
+    text-decoration: none;
+    
+}
+.face{
+    display: flex;
+    margin-left: 60px;
+    margin-top: 23px;
+    color: rgb(33, 114, 255);
+}
+.fa-facebook{
+    color: rgb(33, 114, 255);
+}
+#password{
+    margin-left: 89px;
+    text-decoration: none;
+    color: black;
+}
+#up{
+    display: flex;
+    text-decoration: none;
+    margin-left: 47px;
+    margin-top: -10px;
+}
+.form button:hover{
+    color:  rgb(33, 114, 255);
+    background-color: black;
+    transition: 0.6s;
+    transform: scale(1.2);
+}
